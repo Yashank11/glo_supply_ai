@@ -61,8 +61,10 @@ Create a `.env` file inside the `backend/` directory with the following keys:
 # Server Port (optional, defaults to 8001)
 PORT=8001
 
-# Database (defaults to SQLite if left empty)
+# Database (defaults to SQLite if left empty; or use Neon/PostgreSQL)
 DATABASE_URL=sqlite:///./supply_chain.db
+# Example for Neon PostgreSQL:
+# DATABASE_URL=postgresql://neondb_owner:<your_password>@ep-jolly-thunder-aefz1a1y-pooler.c-2.us-east-2.aws.neon.tech/neondb?sslmode=require
 
 # Neo4j Graph DB (falls back to in-memory NetworkX if left empty)
 NEO4J_URI=bolt://localhost:7687
